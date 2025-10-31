@@ -1,0 +1,101 @@
+# ==============================
+# 🐍 Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==============================
+# 🧱 Virtual Environments
+# ==============================
+venv/
+ENV/
+env/
+.venv/
+.env/
+
+# ==============================
+# 🧰 IDE / Editor files
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==============================
+# 📓 Jupyter / Notebooks
+# ==============================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==============================
+# 🤖 Model Files (Large)
+# ==============================
+*.h5
+*.hdf5
+*.pb
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.tflite
+
+# ==============================
+# 📁 Dataset Folders
+# ==============================
+dataset/
+dataset_small/
+dataset_backup/
+
+# ==============================
+# 📤 Output / Generated Folders
+# ==============================
+outputs/
+outputs_quick/
+outputs_tl/
+outputs_test/
+predictions/
+predictions_testset/
+__output__/
+checkpoints/
+logs/
+
+# ==============================
+# 🧾 Reports and Temporary Files
+# ==============================
+*.csv
+*.xlsx
+*.xls
+*.json
+*.log
+*.tmp
+*.temp
+*.bak
+
+# ==============================
+# ⚙️ OS & Miscellaneous
+# ==============================
+Thumbs.db
+.DS_Store
+ehthumbs.db
+desktop.ini
