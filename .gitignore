@@ -60,6 +60,10 @@ Thumbs.db
 *.onnx
 *.tflite
 
+# Exception: Allow aug_standard2 model to be tracked
+!models/yolo_training/aug_standard2/
+!models/yolo_training/aug_standard2/*.pt
+
 # ==============================
 # 📁 Dataset Folders
 # ==============================
